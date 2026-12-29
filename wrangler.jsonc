@@ -1,0 +1,12 @@
+﻿{
+"name": "postulaciones-kimba-awards",
+"main": "src/index.js",
+  "assets": {
+    "directory": "./public",
+    "run_worker_first": ["/api/*"]
+  },
+"compatibility_date": "2026-12-29"
+}
+
+
+
